@@ -1,0 +1,18 @@
+{
+  "name": "learning-rag",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "selladurai vadivel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
